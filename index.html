@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Germ Clean × BigChange</title>
+    <meta name="description" content="A tailored operational blueprint for Germ Clean — replacing Outlook, SharePoint and spreadsheets with one platform built to scale and franchise your cleaning business.">
+    <meta name="author" content="BigChange">
+    <meta property="og:title" content="Germ Clean × BigChange: Operational Blueprint">
+    <meta property="og:description" content="An interactive proposal showing how BigChange replaces manual scheduling, gives clients real-time visibility, and makes Germ Clean franchise-ready.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bc-blue: #0072CE;
+            --bc-navy: #0A1628;
+            --bc-navy-mid: #0F2140;
+            --bc-green: #28E289;
+            --bc-green-dim: rgba(40,226,137,0.12);
+            --bc-orange: #FF6B00;
+            --bc-orange-dim: rgba(255,107,0,0.10);
+            --bc-grey-50: #F7F8FA;
+            --bc-grey-100: #EEF0F4;
+            --bc-grey-200: #D4D9E2;
+            --bc-grey-400: #8892A4;
+            --bc-charcoal: #1A1D23;
+            --bc-white: #FFFFFF;
+            --font-display: 'Space Grotesk', sans-serif;
+            --font-body: 'DM Sans', sans-serif;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-sm: 0 1px 3px rgba(10,22,40,0.06);
+            --shadow-md: 0 4px 16px rgba(10,22,40,0.08);
+            --transition: 0.25s cubic-bezier(0.4,0,0.2,1);
+        }
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        html{scroll-behavior:smooth}
+        body{font-family:var(--font-body);background:var(--bc-white);color:var(--bc-charcoal);line-height:1.65;-webkit-font-smoothing:antialiased;font-size:16px}
+        .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+        section{padding:80px 0}
+        h1,h2,h3,h4{font-family:var(--font-display);color:var(--bc-navy);line-height:1.2}
+        h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;letter-spacing:-0.02em}
+        h2{font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:700;letter-spacing:-0.015em}
+        h3{font-size:1.25rem;font-weight:600}
+        p{max-width:72ch}
+        a{color:var(--bc-blue);text-decoration:none}
+        a:hover{text-decoration:underline}
+        strong{font-weight:600}
+
+        .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--radius-md);font-family:var(--font-display);font-weight:600;font-size:0.95rem;text-decoration:none;border:2px solid transparent;transition:all var(--transition);cursor:pointer}
+        .btn-primary{background:var(--bc-green);color:var(--bc-navy);border-color:var(--bc-green)}
+        .btn-primary:hover{background:#1fd47e;border-color:#1fd47e;text-decoration:none;transform:translateY(-1px);box-shadow:0 6px 20px rgba(40,226,137,0.35)}
+        .btn-ghost{background:transparent;color:var(--bc-white);border-color:rgba(255,255,255,0.35)}
+        .btn-ghost:hover{background:rgba(255,255,255,0.1);border-color:var(--bc-white);text-decoration:none}
+        .btn-orange{background:var(--bc-orange);color:var(--bc-white);border-color:var(--bc-orange)}
+        .btn-orange:hover{background:#e55f00;border-color:#e55f00;text-decoration:none;transform:translateY(-1px)}
+        .btn svg{width:18px;height:18px;flex-shrink:0}
+
+        .section-header{text-align:center;max-width:680px;margin:0 auto 56px}
+        .section-header .eyebrow{display:inline-block;font-family:var(--font-display);font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}
+        .section-header p{color:var(--bc-grey-400);margin:12px auto 0}
+
+        /* ── HERO ── */
+        #hero{background:var(--bc-navy);background-image:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(0,114,206,0.15) 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 80% 80%,rgba(40,226,137,0.08) 0%,transparent 60%);color:var(--bc-white);padding:72px 0 80px;text-align:center;position:relative;overflow:hidden}
+        #hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.08),transparent)}
+        .hero-logos{display:flex;justify-content:center;align-items:center;gap:20px;margin-bottom:32px;flex-wrap:wrap}
+        .hero-logos img{height:44px}
+        .hero-logos .sep{color:rgba(255,255,255,0.3);font-size:1.5rem;font-weight:300}
+        #hero h1{color:var(--bc-white);max-width:820px;margin:0 auto 16px}
+        #hero h1 em{font-style:normal;color:var(--bc-green)}
+        #hero .subhead{color:rgba(255,255,255,0.75);font-size:1.1rem;max-width:700px;margin:0 auto 36px}
+        .hero-actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+
+        /* ── TRANSFORMATION ── */
+        #transformation{background:var(--bc-grey-50)}
+        .transform-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+        .state-col{padding:36px;border-radius:var(--radius-lg)}
+        .state-col.current{background:var(--bc-white);border:1px solid var(--bc-grey-200)}
+        .state-col.future{background:var(--bc-navy);color:rgba(255,255,255,0.88);border:1px solid rgba(255,255,255,0.06)}
+        .state-col.future h3,.state-col.future strong{color:var(--bc-white)}
+        .state-label{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:20px;padding:6px 14px;border-radius:99px}
+        .current .state-label{background:var(--bc-orange-dim);color:var(--bc-orange)}
+        .future .state-label{background:var(--bc-green-dim);color:var(--bc-green)}
+        .state-col h3{margin-bottom:24px;font-size:1.35rem}
+        .pain-item,.gain-item{margin-bottom:20px;padding-left:28px;position:relative}
+        .pain-item::before,.gain-item::before{position:absolute;left:0;top:2px;font-size:1rem}
+        .pain-item::before{content:'✕';color:var(--bc-orange);font-weight:700}
+        .gain-item::before{content:'✓';color:var(--bc-green);font-weight:700}
+        .pain-item strong,.gain-item strong{display:block;margin-bottom:2px;font-size:0.95rem}
+        .pain-item p,.gain-item p{font-size:0.9rem;color:var(--bc-grey-400);max-width:none}
+        .future .gain-item p{color:rgba(255,255,255,0.6)}
+
+        /* ── BUSINESS CASE ── */
+        .biz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+        .biz-card{background:var(--bc-white);border:1px solid var(--bc-grey-100);border-radius:var(--radius-lg);padding:32px 28px;transition:box-shadow var(--transition),transform var(--transition)}
+        .biz-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+        .biz-icon{width:44px;height:44px;border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:1.3rem}
+        .biz-icon.clients{background:rgba(0,114,206,0.1);color:var(--bc-blue)}
+        .biz-icon.ops{background:var(--bc-green-dim);color:var(--bc-green)}
+        .biz-icon.scale{background:var(--bc-orange-dim);color:var(--bc-orange)}
+        .biz-card h4{font-size:1.05rem;margin-bottom:12px}
+        .biz-card p{font-size:0.9rem;color:var(--bc-grey-400)}
+        .biz-card .metric-tag{display:inline-block;margin-top:16px;font-family:var(--font-display);font-size:0.75rem;font-weight:600;color:var(--bc-blue);background:rgba(0,114,206,0.06);padding:4px 10px;border-radius:99px}
+
+        /* ── ROI CALCULATOR ── */
+        .calc-shell{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;background:var(--bc-white);border:1px solid var(--bc-grey-100);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-sm)}
+        .calc-inputs h3{margin-bottom:24px}
+        .slider-group{margin-bottom:24px}
+        .slider-label{display:flex;justify-content:space-between;align-items:baseline;font-size:0.9rem;font-weight:500;margin-bottom:8px}
+        .slider-val{font-family:var(--font-display);font-weight:700;color:var(--bc-blue)}
+        input[type="range"]{-webkit-appearance:none;width:100%;height:6px;background:var(--bc-grey-100);border-radius:3px;outline:none}
+        input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;background:var(--bc-blue);border-radius:50%;cursor:pointer;box-shadow:0 2px 6px rgba(0,114,206,0.3)}
+        .assumptions-box{margin-top:28px;background:var(--bc-grey-50);padding:20px;border-radius:var(--radius-md);border:1px solid var(--bc-grey-100)}
+        .assumptions-box h4{font-size:0.85rem;margin-bottom:8px;color:var(--bc-grey-400);text-transform:uppercase;letter-spacing:0.06em}
+        .assumptions-list{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:0.82rem;color:var(--bc-grey-400)}
+        .calc-results{text-align:center;display:flex;flex-direction:column;justify-content:center}
+        .big-number{font-family:var(--font-display);font-size:clamp(2.5rem,5vw,3.8rem);font-weight:700;color:var(--bc-green);line-height:1}
+        .big-number-label{font-size:0.95rem;color:var(--bc-grey-400);margin-top:4px}
+        .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0;text-align:left}
+        .stat-box{background:var(--bc-grey-50);padding:16px;border-radius:var(--radius-md);border:1px solid var(--bc-grey-100)}
+        .stat-box .stat-label{font-size:0.78rem;color:var(--bc-grey-400);margin-bottom:4px}
+        .stat-box .stat-val{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--bc-blue)}
+        .donut-wrap{width:200px;height:200px;margin:20px auto 8px}
+        .donut-chart{transform:rotate(-90deg)}
+        .donut-segment{fill:none;stroke-width:16;transition:all 0.4s ease}
+        .legend-row{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:12px 0 24px}
+        .legend-item{display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--bc-grey-400)}
+        .legend-dot{width:10px;height:10px;border-radius:50%}
+        .breakdown-item{background:var(--bc-grey-50);border:1px solid var(--bc-grey-100);border-radius:var(--radius-md);text-align:left;margin-bottom:8px}
+        .breakdown-item summary{padding:12px 16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;font-weight:500;list-style:none}
+        .breakdown-item summary::-webkit-details-marker{display:none}
+        .breakdown-item summary .val{font-family:var(--font-display);font-weight:700;color:var(--bc-green)}
+        .breakdown-item p{padding:0 16px 12px;font-size:0.82rem;color:var(--bc-grey-400);border-top:1px solid var(--bc-grey-100);padding-top:10px;margin-top:2px}
+
+        /* ── IMPLEMENTATION ── */
+        #implementation{background:var(--bc-grey-50)}
+        .timeline-months-row{display:grid;grid-template-columns:repeat(6,1fr);text-align:center;font-family:var(--font-display);font-size:0.72rem;font-weight:600;color:var(--bc-grey-400);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px}
+        .bar-row{display:flex;align-items:center;margin-bottom:10px;min-height:42px}
+        .bar-label{width:180px;flex-shrink:0;text-align:right;padding-right:16px;font-size:0.82rem;font-weight:600;color:var(--bc-navy)}
+        .bar-track{flex:1;position:relative;height:38px}
+        .gantt-bar{position:absolute;top:0;height:100%;border-radius:var(--radius-sm);display:flex;align-items:center;padding:0 14px;color:white;font-family:var(--font-display);font-size:0.78rem;font-weight:600;cursor:pointer;transition:all var(--transition);box-shadow:var(--shadow-sm)}
+        .gantt-bar:hover{filter:brightness(1.08);transform:translateY(-1px);box-shadow:var(--shadow-md)}
+        .gantt-bar.active{outline:2px solid var(--bc-navy);outline-offset:2px}
+        .gantt-detail-box{background:var(--bc-white);border:1px solid var(--bc-grey-100);border-radius:var(--radius-lg);padding:28px;margin-bottom:40px;box-shadow:var(--shadow-sm);transition:opacity 0.15s ease}
+        .gantt-detail-box h4{font-size:1.1rem;margin-bottom:4px}
+        .gantt-detail-box .phase-label{font-family:var(--font-display);font-size:0.8rem;font-weight:600;color:var(--bc-blue);margin-bottom:8px}
+        .gantt-detail-box p{font-size:0.92rem;color:var(--bc-grey-400)}
+        .support-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+        .support-card{background:var(--bc-white);border:1px solid var(--bc-grey-100);border-radius:var(--radius-lg);padding:28px;text-align:center}
+        .support-card img{width:100%;height:130px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:16px}
+        .support-card h4{font-size:1rem;margin-bottom:6px}
+        .support-card p{font-size:0.85rem;color:var(--bc-grey-400);margin:0 auto}
+
+        /* ── PRICING ── */
+        .price-was{text-decoration:line-through;color:var(--bc-grey-400);font-size:0.82rem;margin-right:6px}
+        .price-now{color:var(--bc-navy);font-weight:600}
+        .free-tag{display:inline-block;background:var(--bc-green-dim);color:#15803d;font-family:var(--font-display);font-size:0.7rem;font-weight:700;padding:2px 8px;border-radius:99px;text-transform:uppercase;letter-spacing:0.04em}
+        .savings-banner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;background:linear-gradient(135deg,var(--bc-navy) 0%,var(--bc-navy-mid) 100%);color:var(--bc-white);padding:20px 28px;border-radius:var(--radius-md);margin-top:8px;margin-bottom:24px}
+        .savings-banner .savings-left{font-size:0.92rem}
+        .savings-banner .savings-amount{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--bc-green)}
+        .savings-banner .savings-detail{font-size:0.82rem;color:rgba(255,255,255,0.55);margin-top:2px}
+        .savings-banner .savings-pct{font-family:var(--font-display);font-size:0.82rem;font-weight:700;background:var(--bc-green);color:var(--bc-navy);padding:6px 14px;border-radius:99px}
+        .included-list{margin:0 0 28px 0;list-style:none}
+        .included-list li{padding:8px 0 8px 28px;position:relative;font-size:0.95rem;font-weight:500}
+        .included-list li::before{content:'✓';position:absolute;left:0;color:var(--bc-green);font-weight:700}
+        .quote-table{width:100%;border-collapse:collapse;margin:24px 0 12px;font-size:0.9rem}
+        .quote-table th{background:var(--bc-navy);color:white;padding:12px 14px;text-align:left;font-family:var(--font-display);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.05em}
+        .quote-table td{padding:14px;border-bottom:1px solid var(--bc-grey-100);vertical-align:top}
+        .quote-table .product-name{font-weight:600;color:var(--bc-navy);display:block;margin-bottom:2px}
+        .quote-table .product-desc{font-size:0.82rem;color:var(--bc-grey-400)}
+        .quote-table .totals-row{background:var(--bc-grey-50)}
+        .quote-table .totals-row td{font-family:var(--font-display);font-weight:700;font-size:1.05rem;border-top:2px solid var(--bc-navy);color:var(--bc-navy)}
+        .quote-table .totals-row .price-was{font-size:0.88rem;font-weight:500}
+        .march-badge{display:inline-block;background:var(--bc-orange);color:white;font-family:var(--font-display);font-size:0.7rem;font-weight:700;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:16px}
+        .cta-center{text-align:center;margin-top:36px}
+        @media(max-width:768px){.quote-table,.quote-table tbody,.quote-table tr,.quote-table td{display:block;width:100%}.quote-table thead{display:none}.quote-table tr{margin-bottom:12px;border:1px solid var(--bc-grey-100);border-radius:var(--radius-md);padding:12px}.quote-table td{border-bottom:none;padding:4px 0;text-align:right;position:relative;padding-left:45%}.quote-table td::before{content:attr(data-label);position:absolute;left:0;font-weight:600;font-size:0.75rem;color:var(--bc-grey-400);text-transform:uppercase}}
+
+        /* ── NEXT STEPS ── */
+        #commercial{background:var(--bc-navy);background-image:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(0,114,206,0.1) 0%,transparent 70%);color:var(--bc-white);padding:80px 0 96px}
+        .commercial-card{background:var(--bc-white);color:var(--bc-charcoal);border-radius:var(--radius-lg);padding:48px;max-width:860px;margin:0 auto;box-shadow:0 16px 48px rgba(0,0,0,0.25);border-top:4px solid var(--bc-blue)}
+        .commercial-card h3{font-size:1.7rem;margin-bottom:16px}
+        .commercial-card > p{margin-bottom:20px;font-size:1.05rem}
+        .next-steps-list{margin-top:28px}
+        .step-item{display:flex;gap:16px;margin-bottom:20px;align-items:flex-start}
+        .step-num{width:32px;height:32px;border-radius:50%;flex-shrink:0;background:var(--bc-blue);color:white;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:0.82rem;font-weight:700}
+        .step-item p{font-size:0.95rem}
+        .step-item strong{color:var(--bc-navy)}
+
+        footer{background:var(--bc-navy);color:rgba(255,255,255,0.4);padding:32px 0;text-align:center;font-size:0.8rem}
+
+        @media(max-width:1024px){.transform-grid,.biz-grid,.calc-shell,.support-row{grid-template-columns:1fr}.biz-grid{grid-template-columns:1fr 1fr}}
+        @media(max-width:768px){section{padding:56px 0}#hero{padding:48px 0 56px}.biz-grid,.support-row{grid-template-columns:1fr}.bar-label{width:100px;font-size:0.72rem;padding-right:8px}.gantt-bar{font-size:0.7rem;padding:0 8px}.commercial-card{padding:28px 20px}.assumptions-list,.stat-grid{grid-template-columns:1fr}}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+        .fade-up{animation:fadeUp 0.6s ease forwards}
+        .fade-up-d1{animation-delay:0.1s;opacity:0}
+        .fade-up-d2{animation-delay:0.2s;opacity:0}
+        .fade-up-d3{animation-delay:0.3s;opacity:0}
+    </style>
+</head>
+<body>
+<main>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section id="hero">
+    <div class="wrap">
+        <div class="hero-logos fade-up">
+            <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange" style="height:42px;">
+        </div>
+
+        <h1 class="fade-up fade-up-d1">Outlook and Spreadsheets Can't Scale a Franchise.<br><em>One Platform Can.</em></h1>
+
+        <p class="subhead fade-up fade-up-d2">Tal — your scheduling lives in Outlook, your job data lives in SharePoint, your clients have zero visibility, and your franchise ambitions are stuck until you fix all three. This blueprint maps how BigChange replaces everything with one system built to scale.</p>
+
+        <div class="hero-actions fade-up fade-up-d3">
+            <a href="https://copilot.clari.com/call/dd73e1cd-2d78-4e39-8cc7-126186b26e82" target="_blank" class="btn btn-orange">
+                Watch Meeting Recording
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </a>
+            <a href="#commercial" class="btn btn-primary">View Pricing &amp; Next Steps
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <a href="#transformation" class="btn btn-ghost">See the Business Case</a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════ CURRENT → FUTURE ═══════════════════ -->
+<section id="transformation">
+    <div class="wrap">
+        <div class="section-header">
+            <span class="eyebrow">Where You Are → Where You're Going</span>
+            <h2>The Six Problems Holding Germ Clean Back</h2>
+            <p>Every pain point below was identified directly from our conversation. Each one has a concrete fix built into the BigChange platform.</p>
+        </div>
+
+        <div class="transform-grid">
+            <div class="state-col current">
+                <span class="state-label">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                    Today — Manual &amp; Fragmented
+                </span>
+                <h3>A Patchwork of Tools That Can't Scale</h3>
+
+                <div class="pain-item">
+                    <strong>Outlook Calendar for Scheduling</strong>
+                    <p>No route optimisation, no real-time visibility, no automated customer notifications — just a calendar.</p>
+                </div>
+                <div class="pain-item">
+                    <strong>SharePoint &amp; Excel for Everything Else</strong>
+                    <p>Job data, client records and staff information spread across disconnected spreadsheets. No single source of truth — and no way to report on performance across the business.</p>
+                </div>
+                <div class="pain-item">
+                    <strong>Zero Visibility for Clients</strong>
+                    <p>UCLan's estates team, housing association contacts, Airbnb hosts — they all have to chase by email or phone for updates. No portal, no tracking, no self-service.</p>
+                </div>
+                <div class="pain-item">
+                    <strong>No Timestamped Proof of Work</strong>
+                    <p>Before-and-after photos are taken on personal phones with no time, date or GPS stamp. When a tenant disputes a clean, it's your word against theirs.</p>
+                </div>
+                <div class="pain-item">
+                    <strong>Subcontractors Are Invisible</strong>
+                    <p>Staff going directly to schools, nurseries and residential buildings have no digital timesheets, no job cards and no way to feed completion data back to the office.</p>
+                </div>
+                <div class="pain-item">
+                    <strong>Franchise Model Is Blocked</strong>
+                    <p>Without a consistent, branded operational system, any franchise offering would result in inconsistent quoting, service delivery and customer experience across locations.</p>
+                </div>
+            </div>
+
+            <div class="state-col future">
+                <span class="state-label">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    With BigChange
+                </span>
+                <h3>One Platform. Every Workflow. Franchise-Ready.</h3>
+
+                <div class="gain-item">
+                    <strong>CRM, Scheduling, Invoicing &amp; Reporting — All in One Place</strong>
+                    <p>Replace Outlook, SharePoint and Excel overnight. One system for job management, quoting, timesheets, and business intelligence.</p>
+                </div>
+                <div class="gain-item">
+                    <strong>Branded Customer Portal for Every Client</strong>
+                    <p>UCLan's estates team, housing groups and Airbnb hosts each get their own login to request jobs, accept quotes, track arrivals and download completed job cards — without picking up the phone.</p>
+                </div>
+                <div class="gain-item">
+                    <strong>GPS-Tagged, Timestamped Proof of Work</strong>
+                    <p>Every before-and-after photo is automatically stamped with time, date and location. An irrefutable audit trail for every job — disputes disappear.</p>
+                </div>
+                <div class="gain-item">
+                    <strong>Subcontractors on the System for £1 per Job</strong>
+                    <p>Direct-to-site staff get the BigChange app for timesheets, checklists and job cards — without the cost of a full licence. Full visibility of every hour worked.</p>
+                </div>
+                <div class="gain-item">
+                    <strong>Route Optimisation Built In</strong>
+                    <p>Use the system to optimise your teams' daily schedules using live Google Maps traffic data — saving fuel, time and money across every vehicle team.</p>
+                </div>
+                <div class="gain-item">
+                    <strong>Franchise-Ready from Day One</strong>
+                    <p>Every franchisee operates from the same branded system — consistent quotes, job cards, checklists and customer comms. A client in Preston gets the exact same experience as one in London.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════ BUSINESS CASE ═══════════════════ -->
+<section id="business-case">
+    <div class="wrap">
+        <div class="section-header">
+            <span class="eyebrow">The Financial Case</span>
+            <h2>How Each Fix Hits the Bottom Line</h2>
+            <p>Software is a cost — unless every feature maps to a financial lever. Here's where BigChange pays for itself.</p>
+        </div>
+
+        <div class="biz-grid">
+            <div class="biz-card">
+                <div class="biz-icon clients">👁</div>
+                <h4>DPD-Style Live Tracking Sets You Apart</h4>
+                <p>Clients get a real-time tracking link when your team is en route — a premium touch that no competitor in the Preston cleaning market is offering. Retention starts with visibility.</p>
+                <span class="metric-tag">Track: Client retention rate</span>
+            </div>
+            <div class="biz-card">
+                <div class="biz-icon clients">📄</div>
+                <h4>Branded Job Cards Fire on Completion</h4>
+                <p>The moment a job is done, a Germ Clean-branded card with before-and-after photos, timestamps and customer sign-off sends automatically. No chasing, no disputes.</p>
+                <span class="metric-tag">Track: Dispute resolution time</span>
+            </div>
+            <div class="biz-card">
+                <div class="biz-icon ops">⚡</div>
+                <h4>Only Send Staff Who Can Operate the Kit</h4>
+                <p>Carpet cleans need certified operators. End-of-tenancy needs a different checklist. BigChange flags non-compliant assignments before they happen — no more sending the wrong person to the wrong job.</p>
+                <span class="metric-tag">Track: Re-visit rate</span>
+            </div>
+            <div class="biz-card">
+                <div class="biz-icon ops">⚡</div>
+                <h4>Mandatory Checklists Build Accountability</h4>
+                <p>Weekly office cleans, end-of-tenancy cleans and hazardous spill jobs each get their own checklist. Supervisors can't sign off until every task is ticked — quality is enforced, not assumed.</p>
+                <span class="metric-tag">Track: Checklist completion rate</span>
+            </div>
+            <div class="biz-card">
+                <div class="biz-icon scale">🚀</div>
+                <h4>Stripe Payments on Site — Cash Flow Accelerated</h4>
+                <p>Your existing Stripe account connects directly. Teams take payment via QR code the moment a project job is complete — no 30-day waits for one-off end-of-tenancy work.</p>
+                <span class="metric-tag">Track: Days to payment</span>
+            </div>
+            <div class="biz-card">
+                <div class="biz-icon scale">🚀</div>
+                <h4>Franchise Fee Bundles the System Cost</h4>
+                <p>BigChange's per-user pricing makes it straightforward to build the system cost into your franchise fee. Franchisees are operational from day one — no separate software overhead, no inconsistency.</p>
+                <span class="metric-tag">Track: Franchise rollout speed</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════ ROI CALCULATOR ═══════════════════ -->
+<section id="roi">
+    <div class="wrap">
+        <div class="section-header">
+            <span class="eyebrow">Run the Numbers</span>
+            <h2>Savings Calculator</h2>
+            <p>Defaults are set to Germ Clean's current team of 4 vehicle teams and 1 office administrator.</p>
+        </div>
+
+        <div class="calc-shell">
+            <div class="calc-inputs">
+                <h3>Your Business</h3>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Vehicle Teams</span><span class="slider-val" id="v-eng">4</span></div>
+                    <input type="range" id="r-eng" min="1" max="50" value="4">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Jobs per Team / Day</span><span class="slider-val" id="v-jobs">4</span></div>
+                    <input type="range" id="r-jobs" min="1" max="20" value="4">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Office Staff</span><span class="slider-val" id="v-office">1</span></div>
+                    <input type="range" id="r-office" min="1" max="20" value="1">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Office Avg. Salary (£)</span><span class="slider-val" id="v-salary">£25,000</span></div>
+                    <input type="range" id="r-salary" min="20000" max="60000" value="25000" step="500">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Team Avg. Salary (£)</span><span class="slider-val" id="v-engsal">£22,000</span></div>
+                    <input type="range" id="r-engsal" min="18000" max="50000" value="22000" step="500">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Avg. Revenue per Job (£)</span><span class="slider-val" id="v-rev">£150</span></div>
+                    <input type="range" id="r-rev" min="50" max="2000" value="150" step="10">
+                </div>
+
+                <div class="assumptions-box">
+                    <h4>Key Assumptions</h4>
+                    <div class="assumptions-list">
+                        <span>Job duration reduction: 9.2%</span>
+                        <span>Office admin reduction: 25%</span>
+                        <span>Drive time reduction: 11%</span>
+                        <span>Annual fuel per van: £4,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calc-results">
+                <div>
+                    <p style="font-size:0.85rem;color:var(--bc-grey-400);margin:0 auto 4px;">Estimated Annual Savings</p>
+                    <p class="big-number" id="total-savings">£16,710</p>
+                    <p class="big-number-label">Total annual business benefit</p>
+                </div>
+
+                <div class="stat-grid">
+                    <div class="stat-box">
+                        <p class="stat-label">Potential Extra Jobs</p>
+                        <p class="stat-val" id="extra-jobs">359</p>
+                    </div>
+                    <div class="stat-box">
+                        <p class="stat-label">Potential Extra Revenue</p>
+                        <p class="stat-val" id="extra-revenue">£53,850</p>
+                    </div>
+                    <div class="stat-box">
+                        <p class="stat-label">Saving per Job</p>
+                        <p class="stat-val" id="saving-per-job">£4.58</p>
+                    </div>
+                    <div class="stat-box">
+                        <p class="stat-label">Team Productivity Gain</p>
+                        <p class="stat-val" id="eng-productivity">£8,700</p>
+                    </div>
+                </div>
+
+                <div class="donut-wrap">
+                    <svg class="donut-chart" width="100%" height="100%" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" fill="transparent" stroke="#E8EAF0" stroke-width="14"/>
+                        <circle id="d-eng" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-blue)" stroke-dasharray="0 251.2"/>
+                        <circle id="d-off" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-green)" stroke-dasharray="0 251.2"/>
+                        <circle id="d-fuel" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-orange)" stroke-dasharray="0 251.2"/>
+                    </svg>
+                </div>
+                <div class="legend-row">
+                    <span class="legend-item"><span class="legend-dot" style="background:var(--bc-blue)"></span>Field Productivity</span>
+                    <span class="legend-item"><span class="legend-dot" style="background:var(--bc-green)"></span>Office Productivity</span>
+                    <span class="legend-item"><span class="legend-dot" style="background:var(--bc-orange)"></span>Fuel</span>
+                </div>
+
+                <details class="breakdown-item" open>
+                    <summary><span>Field Productivity</span><span class="val" id="s-eng">£7,656</span></summary>
+                    <p id="d-eng-txt">4 teams × 8.7% salary productivity recovery @ avg £22,000/yr.</p>
+                </details>
+                <details class="breakdown-item" open>
+                    <summary><span>Office Productivity</span><span class="val" id="s-off">£6,250</span></summary>
+                    <p id="d-off-txt">1 office staff × 25% admin reduction @ avg salary £25,000.</p>
+                </details>
+                <details class="breakdown-item" open>
+                    <summary><span>Fuel Savings</span><span class="val" id="s-fuel">£1,760</span></summary>
+                    <p id="d-fuel-txt">4 vehicles × 11% less drive time (est. £4,000 annual fuel per van).</p>
+                </details>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════ IMPLEMENTATION ═══════════════════ -->
+<section id="implementation">
+    <div class="wrap">
+        <div class="section-header">
+            <span class="eyebrow">How We Get You Live</span>
+            <h2>Implementation Timeline</h2>
+            <p>By summer, you'll be running the UCLan deep-clean season entirely on BigChange.</p>
+        </div>
+
+        <div class="timeline-track" style="margin-bottom:36px;">
+            <div class="timeline-months-row">
+                <div>Week 1–2</div><div>Week 3–4</div><div>Week 5–6</div><div>Week 7–8</div><div>Week 9–10</div><div>Ongoing</div>
+            </div>
+            <div>
+                <div class="bar-row">
+                    <span class="bar-label">Setup</span>
+                    <div class="bar-track">
+                        <div class="gantt-bar active" style="left:0;width:33.33%;background:var(--bc-blue);"
+                            data-title="System Build &amp; Configuration"
+                            data-phase="Weeks 1–4"
+                            data-desc="Your dedicated implementation manager spends 16–24 hours one-on-one with you, building out job types, checklists, quote templates, contract schedules and the customer portal — bespoke to Germ Clean.">
+                            Setup &amp; Config
+                        </div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Pilot</span>
+                    <div class="bar-track">
+                        <div class="gantt-bar" style="left:33.33%;width:16.66%;background:var(--bc-orange);"
+                            data-title="Pilot with First Vehicle Team"
+                            data-phase="Weeks 5–6"
+                            data-desc="Roll out to your first vehicle team on live jobs. Test digital job cards, customer notifications, proof-of-work photos and QuickBooks sync on real cleans.">
+                            Pilot
+                        </div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Rollout</span>
+                    <div class="bar-track">
+                        <div class="gantt-bar" style="left:50%;width:16.66%;background:#60a5fa;"
+                            data-title="Full Team Rollout"
+                            data-phase="Weeks 7–8"
+                            data-desc="Gather pilot feedback, make adjustments, then bring all four vehicle teams and direct-to-site staff onto BigChange. Subcontractors onboarded at £1/job.">
+                            Rollout
+                        </div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Live</span>
+                    <div class="bar-track">
+                        <div class="gantt-bar" style="left:66.66%;width:16.66%;background:var(--bc-green);color:var(--bc-navy);"
+                            data-title="Fully Live"
+                            data-phase="Weeks 9–10"
+                            data-desc="BigChange is the primary system. Outlook scheduling and SharePoint spreadsheets are retired. Client portals are active. Route optimisation is running.">
+                            Go-Live
+                        </div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Support</span>
+                    <div class="bar-track">
+                        <div class="gantt-bar" style="left:66.66%;width:33.33%;background:var(--bc-navy);"
+                            data-title="Ongoing Support &amp; Optimisation"
+                            data-phase="Week 9 onwards"
+                            data-desc="24/7 UK support from Leeds. Your account manager helps optimise as you scale — adding vehicles for summer, onboarding franchise locations, and building out advanced reporting.">
+                            24/7 Support
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gantt-detail-box" id="gantt-detail">
+            <h4 id="g-title">System Build &amp; Configuration</h4>
+            <p class="phase-label" id="g-phase">Weeks 1–4</p>
+            <p id="g-desc">Your dedicated implementation manager spends 16–24 hours one-on-one with you, building out job types, checklists, quote templates, contract schedules and the customer portal — bespoke to Germ Clean.</p>
+        </div>
+
+        <div class="support-row">
+            <div class="support-card">
+                <img src="https://i.postimg.cc/C5Tx2xqF/Implementation.png" alt="Onboarding" loading="lazy">
+                <h4>Dedicated Implementation Manager</h4>
+                <p>16–24 hours of one-on-one time building the system around how Germ Clean actually works.</p>
+            </div>
+            <div class="support-card">
+                <img src="https://iili.io/KGKGBLX.md.jpg" alt="BigChange Uni" loading="lazy">
+                <h4>BigChange Uni &amp; Webinars</h4>
+                <p>Self-paced training for you and the team — available from the moment you sign up.</p>
+            </div>
+            <div class="support-card">
+                <img src="https://iili.io/KErc8eR.md.png" alt="UK Support" loading="lazy">
+                <h4>24/7 UK Support — Leeds HQ</h4>
+                <p>Speak to a person, not a chatbot. 250 people in Leeds ready to help.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════ COMMERCIAL / NEXT STEPS ═══════════════════ -->
+<section id="commercial">
+    <div class="wrap">
+        <div class="commercial-card">
+            <h3>The Commercial Package</h3>
+            <span class="march-badge">March Year-End Pricing — Locked In</span>
+            <ul class="included-list">
+                <li>16 hours of dedicated 1-on-1 implementation &amp; training — built into your monthly cost</li>
+                <li>Vehicle tracking hardware fitted to all 3 vehicles at no extra charge</li>
+                <li>5 subcontractor licences for direct-to-site staff — £1 per completed job, no monthly fee</li>
+                <li>Uncapped 24/7 UK-based support from the Leeds HQ</li>
+            </ul>
+
+            <table class="quote-table">
+                <thead>
+                    <tr><th>Qty</th><th>Description</th><th>Standard</th><th>Your Price</th><th>Total</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Qty">1</td>
+                        <td data-label="Description"><span class="product-name">JobWatch — Back Office User</span><span class="product-desc">Web-based licence for your office administrator</span></td>
+                        <td data-label="Standard"><span class="price-was">£79.95</span></td>
+                        <td data-label="Your Price"><span class="price-now">£40.00</span></td>
+                        <td data-label="Total">£40.00</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">3</td>
+                        <td data-label="Description"><span class="product-name">JobWatch + Hard-Wired Vehicle Tracking</span><span class="product-desc">Mobile app licence with real-time vehicle tracking for each team vehicle</span></td>
+                        <td data-label="Standard"><span class="price-was">£79.95</span></td>
+                        <td data-label="Your Price"><span class="price-now">£40.00</span></td>
+                        <td data-label="Total">£120.00</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">1</td>
+                        <td data-label="Description"><span class="product-name">Advanced Customer Service Package</span><span class="product-desc">16–24 hrs implementation + dedicated account manager + 24/7 support</span></td>
+                        <td data-label="Standard">£100.00</td>
+                        <td data-label="Your Price"><span class="price-now">£100.00</span></td>
+                        <td data-label="Total">£100.00</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">5</td>
+                        <td data-label="Description"><span class="product-name">Subcontractor Licence</span><span class="product-desc">Mobile app for direct-to-site staff — timesheets, checklists &amp; job cards. Billed at £1 per completed job in arrears.</span></td>
+                        <td data-label="Standard">£0.00</td>
+                        <td data-label="Your Price"><span class="free-tag">£1/job</span></td>
+                        <td data-label="Total">£0.00</td>
+                    </tr>
+                    <tr class="totals-row">
+                        <td colspan="2" style="text-align:right;padding-right:12px;">Monthly Total (exc. VAT)</td>
+                        <td data-label="Standard Total"><span class="price-was">£419.80</span></td>
+                        <td colspan="2" data-label="Your Monthly Total" style="color:var(--bc-navy);">£260.00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="savings-banner">
+                <div class="savings-left">
+                    <div class="savings-amount">You save £159.80/month</div>
+                    <div class="savings-detail">£1,918 per year — March year-end pricing, locked in for future vehicles too</div>
+                </div>
+                <div class="savings-pct">38% OFF</div>
+            </div>
+
+            <div class="cta-center">
+                <a href="https://landing.bigchange.com/iiRtbKWM5DBW" target="_blank" class="btn btn-primary" style="font-size:1.05rem;padding:16px 32px;">
+                    View &amp; Sign the Order Form
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                </a>
+            </div>
+
+            <div class="next-steps-list">
+                <h4 style="margin-bottom:16px;font-size:1.1rem;">What Happens Next</h4>
+                <div class="step-item">
+                    <span class="step-num">1</span>
+                    <p><strong>Tal &amp; Zab to Discuss Internally</strong> — Remember: BigChange is an all-in-one system with no surprise costs as you scale — and this March pricing locks in your rate.</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">2</span>
+                    <p><strong>Sign Off &amp; Get Your Keys Within 24 Hours</strong> — Once you're ready, you'll receive BigChange logins, access to BigChange Uni, and invites to onboarding webinars straight away.</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">3</span>
+                    <p><strong>Meet Your Account Manager This Week</strong> — A quick call to get acquainted and begin planning your implementation.</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">4</span>
+                    <p><strong>First Implementation Session (≈3 Weeks)</strong> — Your dedicated implementation manager spends 16 hours one-on-one with you, building out job types, checklists, templates and the customer portal — bespoke to Germ Clean.</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">5</span>
+                    <p><strong>Fully Live in 8–10 Weeks</strong> — Roll out to your first vehicle team, gather feedback, then bring the whole business onto BigChange. By summer, you'll be running Germ Clean entirely on the platform.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="wrap">
+        <p>Built specifically for Tal &amp; Zab at Germ Clean Ltd.</p>
+        <p style="margin-top:8px;">&copy; 2026 BigChange. All rights reserved.</p>
+    </div>
+</footer>
+
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const $ = id => document.getElementById(id);
+    const fmt  = n => '£' + Math.round(n).toLocaleString('en-GB');
+    const fmtN = n => Math.round(n).toLocaleString('en-GB');
+    const C = 2 * Math.PI * 40;
+
+    const inputs = {
+        eng: $('r-eng'), jobs: $('r-jobs'), office: $('r-office'),
+        salary: $('r-salary'), engsal: $('r-engsal'), rev: $('r-rev')
+    };
+
+    function setSegment(el, dash, offset) {
+        el.style.strokeDasharray = dash + ' ' + (C - dash);
+        el.style.strokeDashoffset = offset;
+    }
+
+    function calc() {
+        const e = +inputs.eng.value, j = +inputs.jobs.value, o = +inputs.office.value;
+        const s = +inputs.salary.value, es = +inputs.engsal.value, rev = +inputs.rev.value;
+
+        $('v-eng').textContent = e;
+        $('v-jobs').textContent = j;
+        $('v-office').textContent = o;
+        $('v-salary').textContent = fmt(s);
+        $('v-engsal').textContent = fmt(es);
+        $('v-rev').textContent = fmt(rev);
+
+        const SCHED_DAYS = 252, DAYS = 228;
+        const JOB_DUR_RED = 0.08912, FUEL_RED = 0.11, OFF_EFF = 0.25, FUEL_PA = 4000, ENG_PROD_PCT = 0.087;
+
+        const baseJobs = e * j * SCHED_DAYS;
+        const extraJobs = Math.round(baseJobs * JOB_DUR_RED);
+        const extraRevenue = extraJobs * rev;
+
+        const engProd = es * ENG_PROD_PCT * e;
+        const offSaving = s * OFF_EFF * o;
+        const fuelSaving = FUEL_PA * FUEL_RED * e;
+        const total = engProd + offSaving + fuelSaving;
+        const savingPerJob = total / (e * j * DAYS);
+
+        $('total-savings').textContent = fmt(total);
+        $('extra-jobs').textContent = fmtN(extraJobs);
+        $('extra-revenue').textContent = fmt(extraRevenue);
+        $('saving-per-job').textContent = '£' + savingPerJob.toFixed(2);
+        $('eng-productivity').textContent = fmt(engProd);
+
+        $('s-eng').textContent = fmt(engProd);
+        $('s-off').textContent = fmt(offSaving);
+        $('s-fuel').textContent = fmt(fuelSaving);
+
+        $('d-eng-txt').textContent = `${e} teams × ${(ENG_PROD_PCT*100).toFixed(1)}% salary productivity recovery @ avg ${fmt(es)}/yr.`;
+        $('d-off-txt').textContent = `${o} office staff × 25% admin reduction @ avg salary ${fmt(s)}.`;
+        $('d-fuel-txt').textContent = `${e} vehicles × 11% less drive time (est. £${FUEL_PA.toLocaleString('en-GB')} annual fuel per van).`;
+
+        if (total === 0) { setSegment($('d-eng'),0,0); setSegment($('d-off'),0,0); setSegment($('d-fuel'),0,0); return; }
+
+        const engD = (engProd/total)*C, offD = (offSaving/total)*C, fuelD = C - engD - offD;
+        setSegment($('d-eng'), engD, 0);
+        setSegment($('d-off'), offD, C - engD);
+        setSegment($('d-fuel'), fuelD, C - engD - offD);
+    }
+
+    Object.values(inputs).forEach(i => i && i.addEventListener('input', calc));
+    calc();
+
+    // Gantt
+    const bars = document.querySelectorAll('.gantt-bar');
+    bars.forEach(bar => {
+        bar.addEventListener('click', () => {
+            const box = $('gantt-detail');
+            box.style.opacity = '0.4';
+            setTimeout(() => {
+                $('g-title').textContent = bar.dataset.title;
+                $('g-phase').textContent = bar.dataset.phase;
+                $('g-desc').textContent = bar.dataset.desc;
+                box.style.opacity = '1';
+            }, 120);
+            bars.forEach(b => b.classList.remove('active'));
+            bar.classList.add('active');
+        });
+    });
+});
+</script>
+</body>
+</html>
